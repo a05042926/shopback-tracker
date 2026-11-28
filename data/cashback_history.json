@@ -10705,19 +10705,19 @@
   },
   {
     "platform": "Hotels.com",
-    "rate": 5.5,
+    "rate": 13.0,
     "is_upsized": true,
     "url": "https://www.shopback.com.tw/hotels-com",
     "date": "2026-11-28",
-    "scraped_at": "2026-11-28 00:17:44"
+    "scraped_at": "2026-11-28 22:38:22"
   },
   {
     "platform": "Booking.com",
-    "rate": 9.0,
+    "rate": 5.5,
     "is_upsized": true,
     "url": "https://www.shopback.com.tw/booking-com",
     "date": "2026-11-28",
-    "scraped_at": "2026-11-28 00:17:44"
+    "scraped_at": "2026-11-28 22:38:22"
   },
   {
     "platform": "KKday",
@@ -10725,7 +10725,7 @@
     "is_upsized": true,
     "url": "https://www.shopback.com.tw/kkday",
     "date": "2026-11-28",
-    "scraped_at": "2026-11-28 00:17:44"
+    "scraped_at": "2026-11-28 22:38:22"
   },
   {
     "platform": "Trip.com",
@@ -10733,7 +10733,7 @@
     "is_upsized": true,
     "url": "https://www.shopback.com.tw/trip-com",
     "date": "2026-11-28",
-    "scraped_at": "2026-11-28 00:17:44"
+    "scraped_at": "2026-11-28 22:38:22"
   },
   {
     "platform": "Agoda",
@@ -10741,7 +10741,7 @@
     "is_upsized": true,
     "url": "https://www.shopback.com.tw/agoda",
     "date": "2026-11-28",
-    "scraped_at": "2026-11-28 00:17:44"
+    "scraped_at": "2026-11-28 22:38:22"
   },
   {
     "platform": "Klook",
@@ -10749,6 +10749,6 @@
     "is_upsized": true,
     "url": "https://www.shopback.com.tw/klook",
     "date": "2026-11-28",
-    "scraped_at": "2026-11-28 00:17:44"
+    "scraped_at": "2026-11-28 22:38:22"
   }
 ]
